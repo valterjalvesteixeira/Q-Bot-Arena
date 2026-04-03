@@ -64,20 +64,17 @@ It demonstrates:
 - Interactive UI with Streamlit  
 
 ## 🏗️ Project Structure
-Q-Bot Arena/
-│
-├── app/
-│ └── streamlit_app.py
-│
-├── src/
-│ ├── agent.py
-│ ├── environment.py
-│ ├── simulation.py
-│ ├── config.py
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
+Q-Bot-Arena/
+  - app/
+  -streamlit_app.py
+- src/
+  - agent.py
+  - environment.py
+  - simulation.py
+  - config.py
+- README.md
+-requirements.txt
+-.gitignore
 
 ## How it works
 
